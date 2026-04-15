@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1, 
+    "difficulty": "Easy", 
+    "question": "Show all companies in the IT sector."
+  },
+  {
+    "id": 2, 
+    "difficulty": "Easy", 
+    "question": "What are the names of students in the Mathematics branch?"
+  },
+  {
+    "id": 3, 
+    "difficulty": "Medium", 
+    "question": "How many students got an offer from Microsoft?"
+  },
+  {
+    "id": 4, 
+    "difficulty": "Medium", 
+    "question": "Which students have a CGPA higher than 9.0?"
+  },
+  {
+    "id": 5, 
+    "difficulty": "Hard", 
+    "question": "What is the highest CTC offered to any student with Expert Python skills?"
+  },
+  {
+    "id": 6,
+    "difficulty": "Hard",
+    "question": "Which company offered the highest CTC overall, and what was the amount?"
+  },
+  {
+    "id": 7,
+    "difficulty": "Medium",
+    "question": "How many on-campus drives are scheduled in March 2026?"
+  },
+  {
+    "id": 8,
+    "difficulty": "Edge Case - Ambiguous",
+    "question": "Who pays the most?"
+  },
+  {
+    "id": 9,
+    "difficulty": "Medium",
+    "question": "List all students who have 'Intermediate' proficiency in Machine Learning."
+  },
+  {
+    "id": 10,
+    "difficulty": "Hard",
+    "question": "What is the average CGPA of students who received an offer from a Tier 1 company?"
+  },
+  {
+    "id": 11,
+    "difficulty": "Edge Case - Zero Results",
+    "question": "How many students got an offer above 100 LPA?"
+  },
+  {
+    "id": 12,
+    "difficulty": "Hard",
+    "question": "List the names of students who have both Python and Java skills."
+  },
+  {
+    "id": 13,
+    "difficulty": "Medium",
+    "question": "Which companies have headquarters in Bangalore?"
+  },
+  {
+    "id": 14,
+    "difficulty": "Hard",
+    "question": "Show me the roll numbers of students who got roles as a 'Software Engineer'."
+  },
+  {
+    "id": 15,
+    "difficulty": "Hard",
+    "question": "What is the average CTC offered by companies in the Finance sector?"
+  },
+  {
+    "id": 16,
+    "difficulty": "Edge Case - Negative",
+    "question": "Show me the students who have not received any offers yet."
+  },
+  {
+    "id": 17,
+    "difficulty": "Medium",
+    "question": "Count the number of drives where the minimum CGPA required is 8.0 or lower."
+  },
+  {
+    "id": 18,
+    "difficulty": "Edge Case - Aggregation",
+    "question": "How many total offers were handed out by Infosys?"
+  },
+  {
+    "id": 19,
+    "difficulty": "Medium",
+    "question": "Which students are in the 2026 graduation year and studying Electrical Engg?"
+  },
+  {
+    "id": 20,
+    "difficulty": "Hard",
+    "question": "Find the student with the lowest CGPA who still managed to get an offer from a Tier 1 company."
+  },
+  {
+    "id": 21,
+    "difficulty": "Edge Case - Zero Results",
+    "question": "Which Tier 3 companies are hiring for Quant Analyst roles?"
+  },
+  {
+    "id": 22,
+    "difficulty": "Medium",
+    "question": "What are all the unique skills possessed by students with a CGPA above 9.0?"
+  },
+  {
+    "id": 23,
+    "difficulty": "Hard",
+    "question": "List the names and CTCs of students who got an offer on exactly 2026-03-11."
+  },
+  {
+    "id": 24,
+    "difficulty": "Medium",
+    "question": "How many Tier 1 companies are in the database?"
+  },
+  {
+    "id": 25,
+    "difficulty": "Hard",
+    "question": "What is the difference between the highest and lowest CTC offered in the database?"
+  },
+  {
+    "id": 26,
+    "difficulty": "Easy",
+    "question": "List all students who are studying for a B.Tech degree."
+  },
+  {
+    "id": 27,
+    "difficulty": "Easy",
+    "question": "Show all the skills listed for the student with ID number 5."
+  },
+  {
+    "id": 28,
+    "difficulty": "Medium",
+    "question": "How many companies have their headquarters in either Mumbai or Pune?"
+  },
+  {
+    "id": 29,
+    "difficulty": "Medium",
+    "question": "Which drives have a minimum CGPA requirement strictly between 7.5 and 8.5?"
+  },
+  {
+    "id": 30,
+    "difficulty": "Hard",
+    "question": "List the names of students who received an offer for a 'Data Scientist' role."
+  },
+  {
+    "id": 31,
+    "difficulty": "Hard",
+    "question": "Which branch has the highest average CGPA among its students?"
+  },
+  {
+    "id": 32,
+    "difficulty": "Edge Case - Negative",
+    "question": "Show me the names of companies that have not conducted any drives yet."
+  },
+  {
+    "id": 33,
+    "difficulty": "Medium",
+    "question": "Find the roll numbers of all students whose name starts with the letter 'A'."
+  },
+  {
+    "id": 34,
+    "difficulty": "Hard",
+    "question": "What is the average CTC of students specifically from the Computer Science branch?"
+  },
+  {
+    "id": 35,
+    "difficulty": "Edge Case - Zero Results",
+    "question": "How many students with a CGPA below 6.0 managed to get an offer from a Tier 1 company?"
+  },
+  {
+    "id": 36,
+    "difficulty": "Hard",
+    "question": "Which students have received more than one offer?"
+  },
+  {
+    "id": 37,
+    "difficulty": "Medium",
+    "question": "What are the different types of offers (offer types) recorded in the system?"
+  },
+  {
+    "id": 38,
+    "difficulty": "Edge Case - Ambiguous",
+    "question": "Who is the smartest student in the database?"
+  },
+  {
+    "id": 39,
+    "difficulty": "Medium",
+    "question": "How many total offers were successfully made in the year 2025?"
+  },
+  {
+    "id": 40,
+    "difficulty": "Hard",
+    "question": "Find the name of the company that hired the most students from the Electrical Engg branch."
+  },
+  {
+    "id": 41,
+    "difficulty": "Hard",
+    "question": "List the CTCs of all offers made in April 2026."
+  },
+  {
+    "id": 42,
+    "difficulty": "Medium",
+    "question": "Which Tier 2 companies operate specifically in the Finance sector?"
+  },
+  {
+    "id": 43,
+    "difficulty": "Edge Case - Aggregation",
+    "question": "What is the total combined CTC of all offers handed out by Google?"
+  },
+  {
+    "id": 44,
+    "difficulty": "Hard",
+    "question": "List all the skills of the student who got the highest CTC offer overall."
+  },
+  {
+    "id": 45,
+    "difficulty": "Hard",
+    "question": "Which company has conducted the highest number of placement drives?"
+  },
+  {
+    "id": 46,
+    "difficulty": "Medium",
+    "question": "Show all the unique roles being offered across all on-campus drives."
+  },
+  {
+    "id": 47,
+    "difficulty": "Edge Case - Data Mismatch",
+    "question": "How many companies are classified as Tier 4?"
+  },
+  {
+    "id": 48,
+    "difficulty": "Hard",
+    "question": "Find the 3rd highest CTC offered in the entire database."
+  },
+  {
+    "id": 49,
+    "difficulty": "Edge Case - Semantic",
+    "question": "Which people know C++ at an Expert level?"
+  },
+  {
+    "id": 50,
+    "difficulty": "Hard",
+    "question": "What is the name, branch, and offered CTC of the student with 'Beginner' Java skills who got an offer from a Tier 1 company headquartered in Hyderabad?"
+  }
+]
